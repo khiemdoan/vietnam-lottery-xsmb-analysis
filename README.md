@@ -10,7 +10,7 @@ Dự án này được tạo bởi [Khiêm Đoàn](https://github.com/khiemdoan)
 
 | Lottery (Xổ số) | Loto (Lô tô) |
 | :------------: | :----------: |
-| <table><tr><td>Date (Ngày)</td><td>18-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>17203</td></tr><tr><td>First (Giải nhất)</td><td>95700</td></tr><tr><td>Second (Giải nhì)</td><td>14788, 39539</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>87110, 17094, 79174</td></tr><tr><td>94441, 82241, 39073</td></tr><tr><td>Fourth (Giải tư)</td><td>5109, 7739, 5715, 9422</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>6439, 6440, 0194</td></tr><tr><td>8148, 1964, 3397</td></tr><tr><td>Sixth (Giải sáu)</td><td>819, 417, 554</td></tr><tr><td>Seventh (Giải bảy)</td><td>64, 66, 18, 25</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>0, 3, 9</td></tr><tr><td>1</td><td>0, 5, 7, 8, 9</td></tr><tr><td>2</td><td>2, 5</td></tr><tr><td>3</td><td>9, 9, 9</td></tr><tr><td>4</td><td>0, 1, 1, 8</td></tr><tr><td>5</td><td>4</td></tr><tr><td>6</td><td>4, 4, 6</td></tr><tr><td>7</td><td>3, 4</td></tr><tr><td>8</td><td>8</td></tr><tr><td>9</td><td>4, 4, 7</td></tr></table> |
+| <table><tr><td>Date (Ngày)</td><td>19-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>18347</td></tr><tr><td>First (Giải nhất)</td><td>87376</td></tr><tr><td>Second (Giải nhì)</td><td>81347, 25092</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>89536, 90966, 20464</td></tr><tr><td>23936, 38607, 46343</td></tr><tr><td>Fourth (Giải tư)</td><td>7523, 5578, 8023, 2427</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>7003, 3027, 0073</td></tr><tr><td>2766, 3124, 9987</td></tr><tr><td>Sixth (Giải sáu)</td><td>737, 586, 565</td></tr><tr><td>Seventh (Giải bảy)</td><td>58, 04, 55, 14</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>3, 4, 7</td></tr><tr><td>1</td><td>4</td></tr><tr><td>2</td><td>3, 3, 4, 7, 7</td></tr><tr><td>3</td><td>6, 6, 7</td></tr><tr><td>4</td><td>3, 7, 7</td></tr><tr><td>5</td><td>5, 8</td></tr><tr><td>6</td><td>4, 5, 6, 6</td></tr><tr><td>7</td><td>3, 6, 8</td></tr><tr><td>8</td><td>6, 7</td></tr><tr><td>9</td><td>2</td></tr></table> |
 
 ## Data (Dữ liệu)
 
@@ -57,7 +57,7 @@ df.info()
 
   Max: 126. Min: 79.
 
-  Mean: 97.47. Standard deviation: 9.64.
+  Mean: 97.47. Standard deviation: 9.68.
 
   <h3>Detail (Chi tiết)</h3>
 
