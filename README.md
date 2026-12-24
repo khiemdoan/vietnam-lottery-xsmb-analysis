@@ -10,7 +10,7 @@ Dự án này được tạo bởi [Khiêm Đoàn](https://github.com/khiemdoan)
 
 | Lottery (Xổ số) | Loto (Lô tô) |
 | :------------: | :----------: |
-| <table><tr><td>Date (Ngày)</td><td>23-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>85622</td></tr><tr><td>First (Giải nhất)</td><td>82876</td></tr><tr><td>Second (Giải nhì)</td><td>08845, 35881</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>53644, 12154, 88199</td></tr><tr><td>96725, 74913, 83178</td></tr><tr><td>Fourth (Giải tư)</td><td>3052, 9575, 6502, 2955</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>3406, 3633, 1301</td></tr><tr><td>5796, 6261, 6850</td></tr><tr><td>Sixth (Giải sáu)</td><td>493, 497, 557</td></tr><tr><td>Seventh (Giải bảy)</td><td>54, 08, 38, 35</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 2, 6, 8</td></tr><tr><td>1</td><td>3</td></tr><tr><td>2</td><td>2, 5</td></tr><tr><td>3</td><td>3, 5, 8</td></tr><tr><td>4</td><td>4, 5</td></tr><tr><td>5</td><td>0, 2, 4, 4, 5, 7</td></tr><tr><td>6</td><td>1</td></tr><tr><td>7</td><td>5, 6, 8</td></tr><tr><td>8</td><td>1</td></tr><tr><td>9</td><td>3, 6, 7, 9</td></tr></table> |
+| <table><tr><td>Date (Ngày)</td><td>24-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>45156</td></tr><tr><td>First (Giải nhất)</td><td>60752</td></tr><tr><td>Second (Giải nhì)</td><td>90558, 94674</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>21510, 01251, 61691</td></tr><tr><td>25760, 10653, 34020</td></tr><tr><td>Fourth (Giải tư)</td><td>4625, 7681, 2308, 9842</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>6893, 6518, 2079</td></tr><tr><td>6182, 9445, 9560</td></tr><tr><td>Sixth (Giải sáu)</td><td>344, 871, 601</td></tr><tr><td>Seventh (Giải bảy)</td><td>03, 47, 65, 94</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 3, 8</td></tr><tr><td>1</td><td>0, 8</td></tr><tr><td>2</td><td>0, 5</td></tr><tr><td>3</td><td>-</td></tr><tr><td>4</td><td>2, 4, 5, 7</td></tr><tr><td>5</td><td>1, 2, 3, 6, 8</td></tr><tr><td>6</td><td>0, 0, 5</td></tr><tr><td>7</td><td>1, 4, 9</td></tr><tr><td>8</td><td>1, 2</td></tr><tr><td>9</td><td>1, 3, 4</td></tr></table> |
 
 ## Data (Dữ liệu)
 
@@ -55,9 +55,9 @@ df.info()
 <details>
   <summary><h2>Analysis of one-year Loto results (Phân tích kết quả lô tô trong 1 năm)</h2></summary>
 
-  Max: 128. Min: 79.
+  Max: 128. Min: 80.
 
-  Mean: 97.47. Standard deviation: 9.67.
+  Mean: 97.47. Standard deviation: 9.66.
 
   <h3>Detail (Chi tiết)</h3>
 
